@@ -1,0 +1,6 @@
+# Source material (not shared)
+original/
+
+# OS / editor clutter
+.DS_Store
+*.swp
