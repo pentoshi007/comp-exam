@@ -19,3 +19,6 @@ li { margin: 1px 0; }
 hr { border: none; border-top: 1px dashed #bbb; margin: 14px 0; }
 code { font-size: 9pt; }
 header h1.title { string-set: doctitle content(); }
+ul.task-list { list-style: none; padding-left: 4px; }
+ul.task-list input { display: none; }
+ul.task-list li::before { content: "☐"; color: #16324f; margin-right: 6px; }
