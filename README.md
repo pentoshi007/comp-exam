@@ -18,7 +18,7 @@ Every note comes as **Markdown** (read it on GitHub) and **PDF** (print it or re
 |---|---|---|
 | Numerical ability | 1. Number Systems: factors, divisibility, remainders, HCF/LCM, recurring decimals, exponents, series, counting, number puzzles | [Markdown](numerical/1-number-systems.md) · [PDF](numerical/1-number-systems.pdf) |
 | Verbal ability | *coming soon* | [verbal/](verbal/) |
-| Non-verbal / logical reasoning | *coming soon* | [non-verbal/](non-verbal/) |
+| Non-verbal / logical reasoning | 1. Statements: conclusions, assumptions, arguments, courses of action, cause & effect, inferences | [Markdown](non-verbal/1-statements.md) · [PDF](non-verbal/1-statements.pdf) |
 
 ## Folder layout
 
